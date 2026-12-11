@@ -15,7 +15,7 @@ Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
 
 | | What it is |
 | --- | --- |
-| [**Lessons**](https://academy.tonalscript.com/) | Learn TonalScript and harmony by changing real scores: lessons, chord reading and score puzzles. Free. |
+| [**Lessons**](https://academy.tonalscript.com/) | Learn TonalScript and harmony by changing real scores. Coming soon. |
 | **TonalLibrary** | Templates, examples and scores, in the [TonalScript editor](https://app.tonalscript.com) under Menu › Library. |
 
 ### TonalLab
