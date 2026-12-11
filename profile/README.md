@@ -17,7 +17,13 @@ Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
 | --- | --- |
 | [**Lessons**](https://academy.tonalscript.com/) | Learn TonalScript and harmony by changing real scores. Coming soon. |
 | **Tonal Library** | Templates, examples and scores, in the [TonalScript editor](https://app.tonalscript.com) under Menu › Library. |
-| **Tonal Lab** | [Spatial Score](https://tonal-lab.vercel.app/spatial-score) and [Tonal Atlas](https://tonal-lab.vercel.app/tonal-atlas): experiments in seeing music as space. |
 
-Tonal Academy (lessons, Tonal Library and Tonal Lab) and the TonalScript editor are not open-licensed.
+### Tonal Lab
+
+| | What it is |
+| --- | --- |
+| [**Spatial Score**](https://tonal-lab.vercel.app/spatial-score) | A piece as motion in tonal space. |
+| [**Tonal Atlas**](https://tonal-lab.vercel.app/tonal-atlas) | Music as a universe: every piece a star in its key, each degree a planet. |
+
+Experiments in progress, free to open. Tonal Academy, Tonal Library, Tonal Lab and the TonalScript editor are not open-licensed.
 "TonalScript" and "Tonal Pad" name the TonalScript project; the licenses do not cover these names or logos.
