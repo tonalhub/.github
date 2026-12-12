@@ -10,6 +10,7 @@ Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
 | [**TonalPad**](https://github.com/tonalhub/tonal-pad) | Your computer keyboard as a MIDI instrument, with function-theory chords and live Roman numerals. [Open it](https://tonalhub.github.io/tonal-pad/). | MIT |
 | [**Grammar**](https://github.com/tonalhub/tonalscript/blob/main/grammar/GRAMMAR.md) | The complete TonalScript language. | CC BY 4.0 |
 | [**AI prompt**](https://github.com/tonalhub/tonalscript/blob/main/ai/AI_PROMPT.md) | Teaches AI assistants to write TonalScript. | MIT |
+| [**Open library**](https://github.com/tonalhub/tonalscript/tree/main/library) | Harmony models, chord progressions, keyboard, guitar and drum patterns and public-domain songs in TonalScript. | CC BY 4.0 |
 
 ### TonalAcademy
 
