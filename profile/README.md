@@ -22,9 +22,9 @@ Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
 
 | | What it is |
 | --- | --- |
-| [**Spatial Score**](https://tonal-lab.vercel.app/spatial-score) | A piece as motion in tonal space. |
-| [**TonalAtlas**](https://tonal-lab.vercel.app/tonal-atlas) | Music as a universe: every piece a star in its key, each degree a planet. |
-| [**TonalCrystal**](https://tonal-lab.vercel.app/tonal-crystal) | Sail the Tonnetz in three dimensions with TonalPad: play chords and the view glides through an endless crystal. |
+| [**Spatial Score**](https://lab.tonalscript.com/spatial-score) | A piece as motion in tonal space. |
+| [**TonalAtlas**](https://lab.tonalscript.com/tonal-atlas) | Music as a universe: every piece a star in its key, each degree a planet. |
+| [**TonalCrystal**](https://lab.tonalscript.com/tonal-crystal) | Sail the Tonnetz in three dimensions with TonalPad: play chords and the view glides through an endless crystal. |
 
 Experiments in progress, free to open. TonalAcademy, TonalLibrary, TonalLab and the TonalScript editor are not open-licensed.
 "TonalScript" and "TonalPad" name the TonalScript project; the licenses do not cover these names or logos.
