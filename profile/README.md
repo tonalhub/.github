@@ -1,4 +1,4 @@
-## TonalHub — *Music, Code, Human*
+## TonalHub — *Music, Language, Human*
 
 Open tools and documents from [TonalScript](https://tonalscript.com), the text language for music.
 Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
