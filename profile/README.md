@@ -17,7 +17,7 @@ Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
 | | What it is |
 | --- | --- |
 | [**Lessons**](https://academy.tonalscript.com/) | Learn TonalScript and harmony by changing real scores: lessons, chord reading and score puzzles. Free. |
-| [**TonalAtlas**](https://lab.tonalscript.com/tonal-atlas) | The score library as a map of keys: every piece a star in its key. Play along on TonalPad while it plays, and save the songs you learn in TonalAcademy to My Atlas. Also in the [Academy library](https://academy.tonalscript.com/#library). |
+| [**TonalAtlas**](https://lab.tonalscript.com/tonal-atlas) | The score library as a map of keys: every piece a star in its key. Play along on TonalPad while it plays, and try My Atlas: save the songs you learn in TonalAcademy on this device. Also in the [Academy library](https://academy.tonalscript.com/#library). |
 
 ### TonalLab
 
