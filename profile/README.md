@@ -17,13 +17,13 @@ Front page: **[tonalhub.github.io](https://tonalhub.github.io)**
 | | What it is |
 | --- | --- |
 | [**Lessons**](https://academy.tonalscript.com/) | Learn TonalScript and harmony by changing real scores: lessons, chord reading and score puzzles. Free. |
-| [**TonalAtlas**](https://lab.tonalscript.com/tonal-atlas) | The score library as a map of keys: every piece a star in its key. Play along on TonalPad while it plays. Also in the [Academy library](https://academy.tonalscript.com/#library). |
+| [**TonalAtlas**](https://lab.tonalscript.com/tonal-atlas) | The score library as a map of keys: every piece a star in its key. Play along on TonalPad while it plays, and save the songs you learn in TonalAcademy to My Atlas. Also in the [Academy library](https://academy.tonalscript.com/#library). |
 
 ### TonalLab
 
 | | What it is |
 | --- | --- |
-| [**Spatial Score**](https://lab.tonalscript.com/spatial-score) | A piece as motion in tonal space. The script follows along; play along on TonalPad. |
+| [**Spatial Score**](https://lab.tonalscript.com/spatial-score) | A piece as motion in tonal space. The script follows along; play along on TonalPad. Also in a [crystal theme](https://lab.tonalscript.com/spatial-score?theme=crystal). |
 | [**TonalCrystal**](https://lab.tonalscript.com/tonal-crystal) | Sail the Tonnetz in three dimensions with TonalPad: play chords and the view glides through an endless crystal. |
 
 Two free tools for seeing and playing music in space. TonalAcademy, TonalAtlas, TonalLab and the TonalScript editor are not open-licensed.
